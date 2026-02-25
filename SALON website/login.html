@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>barber shop website</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.4/css/fontawesome.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons"
+rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Lobster&display=swap" rel="stylesheet">
+  
+
+<script src="https://cdn.jsdelivr.net/gh/cferdinandi/smooth-scroll/dist/smooth-scroll.polyfills.min.js"></script>
+
+
+
+
+</head>
+<body>
+
+
+
+<!-----banner-->>
+
+<section id="banner">
+<img src="images.html/L1.jpg" class="logo">
+
+<div class="banner-text">
+<h1>Heaven Family Salon</h1>
+<p>Our services will make you feel like a heaven</p>
+<div class="banner-btn">
+<a href="Services.html"><span></span>FIND OUT</a>
+<a href="feature.html"><span></span>READ MORE</a>
+</div>
+</div>
+</section>
+
+<div id="sideNav">
+<nav>
+  <ul>
+  <li><a href="#banner">HOME</a></li>
+  
+  <li><a href="#testimonial">FEEDBACK</a></li>
+  <li><a href="#footer">CONTACT</a></li>  
+  </ul>
+</nav>
+</div>
+<div id="menuBtn">
+  <img src="images.html/menu.png" id="menu">
+</div>
+
+<!---Testimonial---->
+<section id="testimonial">
+    <div class="title-text">
+      <p>FEEDBACK</p>
+      <h1>What Client Says</h1>
+        </div>
+  
+  <div class="testimonial-row">
+  <div class="testimonial-column">
+    <div class="user">
+      <img src="images.html/img-1.jpg">
+      <div class="user-info">
+        <h4>BHUSHAN PRADHAN <span class="material-icons-outlined">
+          verified_user
+          </span></h4>
+        <small>@bhushanpradhan</small>
+      </div>
+    </div>
+    <p>such a nice and deciplined staff .
+      they are well professional in their work i am really satisfide with heaven family salon .</p>
+  </div>
+  <div class="testimonial-column">
+    <div class="user">
+      <img src="images.html/img-2.jpg">
+      <div class="user-info">
+        <h4>NEHA DATAR <span class="material-icons-outlined">
+          verified_user
+          </span></h4>
+        <small>@NEHAD</small>
+      </div>
+    </div>
+    <p> heaven family salon have very good staff. they are very polite and well talented.
+      there services are very good and also rates are very low thats why i really like this salon.
+      must visit heaven family salon.
+      </p>
+  </div>
+  <div class="testimonial-column">
+    <div class="user">
+      <img src="images.html/img-3.jpg">
+      <div class="user-info">
+        <h4>gurupreet singh <span class="material-icons-outlined">
+          verified_user
+          </span></h4>
+        <small>@singhg</small>
+      </div>
+    </div>
+    <p>very good hairstylist in heaven family salon . i am fully satisfide with there services. and i enjoyed there services.
+      </p>
+  </div>
+  
+  </div>
+  
+  </section>
+  
+  <!---foooter---->
+  <section id="footer">
+    <img src="images.html/footer-img.png" class="footer-img">
+  <div class="title-text">
+    <p>CONTACT</p>
+    <h1>Visit Shop Today</h1>
+      </div>
+      <div class="footer-row">
+  <div class="footer-left">
+  <h1>Opening Hours</h1>
+  <p><i class="fa fa-clock-o"></i>Monday to Friday - 9am to 10pm</p>
+  <p><i class="fa fa-clock-o"></i>Saturday to Sunday - 8am to 11pm</p>
+  </div>
+  <div class="footer-right">
+   <h1>Get In Touch</h1>
+   <p>Shop No-7, Kamal Niwas Housing Socity Jaydevsingh Nagar oppo-Konkan Nagar, Bhandup(West), Mumbai-400078<i class="fa fa-map-marker"></i></p>
+   <p>sachinpamre@gmail.com<i class="fa fa-paper-plane"></i></p>
+   <p>+91 9892772082<img src="images.html/phone.png"></p>
+  </div>
+  
+      </div>
+  
+  
+  <div class="social-links"> 
+    <img src="images.html/facebook.png">
+    <img src="images.html/instagram.png">
+    <img src="images.html/twitter.png">
+    <img src="images.html/youtube.png">
+    <p>Copyright heaven salon youtube channel</p>
+  </div>
+  
+  
+  </section>
+  
+  <script>
+  
+    var menuBtn = document.getElementById("menuBtn")
+    var sideNav = document.getElementById("sideNav")
+    var menu = document.getElementById("menu")
+  
+    sideNav.style.right = "-250px"
+  
+    menuBtn.onclick = function(){
+      if(sideNav.style.right == "-250px"){
+      sideNav.style.right = "0";
+  
+      menu.src = "images.html/close.png"
+    }
+    else{
+      sideNav.style.right = "-250px";
+      menu.src = "images.html/menu.png"
+    }
+    }
+  
+  
+    var scroll = new SmoothScroll('a[href*="#"]', {
+      speed: 1000,
+      speedAsDuration: true
+  });
+  </script>
+  
+  </body>
+  </html>
